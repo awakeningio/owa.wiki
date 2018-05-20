@@ -1,5 +1,17 @@
 Out Of This World Advice is an interactive musical sculpture.  This wiki is for implementation details and notes.
 
+## Environment Variables
+
+    GUI_OSC_IN_PORT=8989
+    GUI_OSC_OUT_PORT=8990
+    GUI_HOST=localhost
+    OWA_HOST=localhost
+    SC_OSC_IN_PORT=8987
+    SC_OSC_OUT_PORT=8988
+    SOUNDS_DIRECTORY_PATH=/Users/colin/Projects/owa/sounds
+    INPUT_ARDUINO_SERIALPORT=/dev/tty.usbmodem1421
+    FADECANDY_HOST=owapi.local
+
 ## Light Animation Testing
 
     $ npm run test_lighting_animation
