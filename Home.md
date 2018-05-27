@@ -2,15 +2,7 @@ Out Of This World Advice is an interactive musical sculpture.  This wiki is for 
 
 ## Environment Variables
 
-    GUI_OSC_IN_PORT=8989
-    GUI_OSC_OUT_PORT=8990
-    GUI_HOST=localhost
-    OWA_HOST=localhost
-    SC_OSC_IN_PORT=8987
-    SC_OSC_OUT_PORT=8988
-    SOUNDS_DIRECTORY_PATH=/Users/colin/Projects/owa/sounds
-    INPUT_ARDUINO_SERIALPORT=/dev/tty.usbmodem1421
-    FADECANDY_HOST=owapi.local
+See [owa_env.j2](https://github.com/awakeningio/owa/blob/master/ansible/roles/owa/templates/owa_env.j2) for an up to date list.
 
 ## Light Animation Testing
 
@@ -39,6 +31,6 @@ To set a single pixel:
 * Kick
 * Hats
 * Lead voice
-    * maybe ping water drop?  include variations, push to switch ?
+    * impulsive
 * Chimes
 * textural clicks woosh ?
