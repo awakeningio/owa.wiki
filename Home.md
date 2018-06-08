@@ -68,9 +68,14 @@ Connect BeagleBone to wifi
     connmanctl> connect <network>
     ...
 
+Resize filesystem:
+
+    $ /opt/scripts/tools/grow_partition.sh
+
 Change hostname and reboot
 
     vi /etc/hostname
+    vi /etc/hosts
     reboot
 
 From local machine, add SSH key to `debian` user at the new hostname:
