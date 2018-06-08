@@ -34,3 +34,51 @@ To set a single pixel:
     * impulsive
 * Chimes
 * textural clicks woosh ?
+
+## BeagleBone Black Wireless Setup
+Installed `bone-debian-9.3-iot-armhf-2018-03-05-4gb.img.xz` (apparently no GUI means IOT now).
+
+Join BeagleBone-XXXX network.
+
+SSH to BeagleBone:
+
+    $ ssh debian@192.168.8.1
+
+password: temppwd
+
+Change password:
+
+    $ passwd
+
+Change sudo to allow no password:
+
+    $ sudo -s
+    $ vi /etc/sudoers.d/admin
+
+Change line to:
+
+    %admin  ALL=(ALL) NOPASSWD:ALL
+
+Connect BeagleBone to wifi
+
+    $ connmanctl
+    connmanctl> scan wifi
+    connmanctl> services
+    connmanctl> agent on
+    connmanctl> connect <network>
+    ...
+
+Change hostname and reboot
+
+    vi /etc/hostname
+    reboot
+
+From local machine, add SSH key to `debian` user at the new hostname:
+
+    $ ssh-copy-id debian@<new host>
+
+SSH should work with no password:
+
+    $ ssh debian@<new host>
+
+And now Ansible can be used to provision.
