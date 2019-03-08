@@ -24,3 +24,4 @@ To set a single pixel:
 ## Others
 
 [Beagle Bone Black Wireless Setup](BeagleBoneBlackWirelessSetup)
+[Button Testing and Calibration](ButtonTestingAndCalibration)
