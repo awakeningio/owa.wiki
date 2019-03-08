@@ -46,27 +46,39 @@ SSH to BeagleBone:
 
 password: temppwd
 
-Change password:
+Change password for debian account:
 
     $ passwd
 
-Change sudo to allow no password:
+Change to root:
 
     $ sudo -s
-    $ vi /etc/sudoers.d/admin
 
-Change line to:
+Allow root ssh login:
 
-    %admin  ALL=(ALL) NOPASSWD:ALL
+    $ vi /etc/ssh/sshd_config
 
-Connect BeagleBone to wifi
+Uncomment:
+
+    PermitRootLogin prohibit-password
+
+Add SSH key to root account:
+
+    $ ssh-keygen
+
+(press return through prompts)
+
+    $ vim .ssh/authorized_keys
+    $ chmod 600 .ssh/authorized_keys
+
+Connect BeagleBone to wifi.  If using a USB wifi adapter (with a beagleboard-x15, need to do this step after reboot).
 
     $ connmanctl
     connmanctl> scan wifi
     connmanctl> services
     connmanctl> agent on
     connmanctl> connect <network>
-    ...
+    connmanctl> quit
 
 Resize filesystem:
 
@@ -78,12 +90,4 @@ Change hostname and reboot
     vi /etc/hosts
     reboot
 
-From local machine, add SSH key to `debian` user at the new hostname:
-
-    $ ssh-copy-id debian@<new host>
-
-SSH should work with no password:
-
-    $ ssh debian@<new host>
-
-And now Ansible can be used to provision.
+Now Ansible can be used to provision.
