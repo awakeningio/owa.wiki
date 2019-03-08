@@ -21,20 +21,6 @@ To set a single pixel:
 [TWEEN.js](https://github.com/tweenjs/tween.js/blob/master/docs/user_guide.md) is also available.
 [TWEEN Easing Curves](http://tweenjs.github.io/tween.js/examples/03_graphs.html)
 
-## Sequencers
-
-### Level 6
-
-* WideBass
-    * Descending bass sound
-    * Using `cs.fm.WideBass` synth in a Pbind
-* Kick
-* Hats
-* Lead voice
-    * impulsive
-* Chimes
-* textural clicks woosh ?
-
 ## BeagleBone Black Wireless Setup
 Installed `bone-debian-9.3-iot-armhf-2018-03-05-4gb.img.xz` (apparently no GUI means IOT now).
 
